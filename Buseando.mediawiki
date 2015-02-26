@@ -3,13 +3,13 @@ Bienvenidos al wiki de Buseando.
 
 == Proyecto ==
 El proyecto está dividido en tres módulos:
-* [Captación de datos]
-* [Cálculo de trayectorias]
-* [Interfaz gráfica]
+* Captación de datos
+* Cálculo de trayectorias
+* Interfaz gráfica
 
 == Reglas de trabajo ==
-1. No cambies la estructura de directorios. 
-2. Nuevas ideas tienen que ser documentadas en [To Do en Buseando|la página de tareas].
-3. Este es un trabajo ad-hoc. Cualquier cambio organizacional será comentado con los participantes en el proyecto.
+#1. No cambies la estructura de directorios. 
+#2. Nuevas ideas tienen que ser documentadas en [To Do en Buseando|la página de tareas].
+#3. Este es un trabajo ad-hoc. Cualquier cambio organizacional será comentado con los participantes en el proyecto.
 
-== Mada de Ruta ==
+== Mapa de Ruta ==

@@ -8,8 +8,8 @@ El proyecto está dividido en tres módulos:
 * Interfaz gráfica
 
 == Reglas de trabajo ==
-#1. No cambies la estructura de directorios. 
-#2. Nuevas ideas tienen que ser documentadas en [To Do en Buseando|la página de tareas].
-#3. Este es un trabajo ad-hoc. Cualquier cambio organizacional será comentado con los participantes en el proyecto.
+# No cambies la estructura de directorios. 
+# Nuevas ideas tienen que ser documentadas en la página de tareas por realizar.
+# Este es un trabajo ad-hoc. Cualquier cambio organizacional será comentado con los participantes en el proyecto.
 
 == Mapa de Ruta ==
